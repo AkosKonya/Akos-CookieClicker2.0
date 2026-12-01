@@ -1,51 +1,60 @@
-body 
+body /* Hela sidan */
 {
-    font-family: Arial, sans-serif; /* Väljer typsnittet Arial */
-    background-color: #1e1e2f; /* Ger sidan en mörkblå bakgrund */
-    color: white; /* Gör texten vit */
-    text-align: center; /* Centrerar texten */
-    padding: 20px; /* Lägger till utrymme runt innehållet */
+    font-family: Arial, sans-serif; /* Typsnitt */
+    background-color: #1e1e2f; /* Bakgrund */
+    color: white; /* Textfärg */
+    text-align: center; /* Centrerar text */
+    padding: 20px; /* Utrymme runt innehållet */
 }
-h1 
+#game /* Spelets område */
 {
-    font-size: 36px; /* Bestämmer rubrikens storlek */
-    margin-bottom: 30px; /* Skapar avstånd under rubriken */
+    max-width: 600px; /* Maximal bredd */
+    margin: auto; /* Centrerar spelet */
+    background-color: #2d2d44; /* Bakgrund */
+    padding: 30px; /* Utrymme inuti */
+    border-radius: 15px; /* Rundade hörn */
 }
-#game 
+#click-target /* Huvudknappen */
 {
-    max-width: 600px; /* Bestämmer containerns maximala bredd */
-    margin: 0 auto; /* Centrerar spelrutan */
-    background-color: #2d2d44; /* Ger spelrutan en mörk bakgrund */
-    padding: 30px; /* Lägger till utrymme inuti spelrutan */
-    border-radius: 15px; /* Gör hörnen rundade */
+    width: 200px; /* Bredd */
+    height: 200px; /* Höjd */
+    background-color: #5865f2; /* Blå färg */
+    color: white; /* Vit text */
+    font-size: 24px; /* Textstorlek */
+    font-weight: bold; /* Fet text */
+    border: none; /* Tar bort kanten */
+    border-radius: 20px; /* Rundade hörn */
+    cursor: pointer; /* Handpekare */
 }
-#stats 
+#click-target:active /* När knappen klickas */
 {
-    font-size: 22px; /* Gör statistiktexten större */
-    margin-bottom: 25px; /* Skapar avstånd under statistiken */
+    transform: scale(0.9); /* Gör knappen mindre */
 }
-#click-target 
+#message-area /* Meddelanden */
 {
-    width: 200px; /* Bestämmer knappens bredd */
-    height: 200px; /* Bestämmer knappens höjd */
-    background-color: #5865f2; /* Ger knappen en blå bakgrund */
-    color: white; /* Gör knappens text vit */
-    font-size: 24px; /* Bestämmer textens storlek */
-    font-weight: bold; /* Gör texten fetstil */
-    border: none; /* Tar bort knappens kantlinje */
-    border-radius: 20px; /* Gör knappens hörn rundade */
-    cursor: pointer; /* Visar en hand när musen är över knappen */
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); /* Lägger till en skugga */
-    transition: transform 0.1s, background-color 0.2s; /* Gör förändringar mjukare */
+    min-height: 30px; /* Reserverar plats */
+    margin-top: 20px; /* Avstånd ovanför */
 }
-#click-target:active 
+.upgrade-card /* Uppgraderingsrutorna */
 {
-    transform: scale(0.90); /* Gör knappen mindre när spelaren klickar */
+    background-color: #3b3b58; /* Bakgrund */
+    padding: 15px; /* Utrymme inuti */
+    margin-top: 20px; /* Avstånd mellan rutorna */
+    border: 2px solid #5865f2; /* Blå kant */
+    border-radius: 15px; /* Rundade hörn */
 }
-#message-area 
+.upgrade-button /* Köpknapparna */
 {
-    min-height: 40px; /* Reserverar plats för meddelanden */
-    margin-top: 20px; /* Skapar avstånd ovanför meddelandet */
-    text-align: center; /* Centrerar meddelandet */
-    font-size: 18px; /* Bestämmer textens storlek */
+    background-color: #5865f2; /* Blå bakgrund */
+    color: white; /* Vit text */
+    padding: 10px 25px; /* Utrymme */
+    font-size: 18px; /* Textstorlek */
+    border: none; /* Tar bort kanten */
+    border-radius: 10px; /* Rundade hörn */
+    cursor: pointer; /* Handpekare */
+}
+.disabled /* När spelaren inte har råd */
+{
+    opacity: 0.5; /* Gör knappen grå */
+    cursor: not-allowed; /* Visar att den inte kan användas */
 }

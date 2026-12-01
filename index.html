@@ -1,21 +1,41 @@
-<!DOCTYPE html> <!-- Anger att dokumentet använder HTML5 -->
-<html lang="sv"> <!-- Startar HTML och anger svenska som språk -->
-<head> <!-- Börjar sidans inställningar -->
-    <meta charset="UTF-8"> <!-- Gör så att svenska bokstäver fungerar -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Anpassar sidan till mobil och dator -->
-    <title>Marabou Daim Cookie Clicker</title> <!-- Anger sidans titel -->
-    <link rel="stylesheet" href="style.css"> <!-- Kopplar CSS-filen till HTML -->
-    <script src="script.js" defer></script> <!-- Kopplar JavaScript-filen och väntar tills HTML har laddats -->
-</head> <!-- Avslutar sidans inställningar -->
-<body> <!-- Börjar sidans synliga innehåll -->
-    <h1>Marabou Daim Cookie Clicker</h1> <!-- Visar spelets huvudrubrik -->
-    <div id="game"> <!-- Skapar huvudcontainern för spelet -->
-        <div id="stats"> <!-- Skapar området för spelets statistik -->
-            <p>Poäng: <span id="score">0</span></p> <!-- Visar spelarens poäng, börjar på 0 -->
-            <p>Poäng per click: <span id="points-per-click">1</span></p> <!-- Visar poäng per klick, börjar på 1 -->
-        </div> <!-- Avslutar statistikområdet -->
-        <button id="click-target">Tryck här, annars är du blind!</button> <!-- Skapar den klickbara knappen -->
-        <div id="message-area"></div> <!-- Skapar området där klickmeddelanden visas -->
-    </div> <!-- Avslutar spelets huvudcontainer -->
-</body> <!-- Avslutar sidans innehåll -->
-</html> <!-- Avslutar HTML-dokumentet -->
+<!DOCTYPE html> <!-- Använder HTML5 -->
+<html lang="sv"> <!-- Anger svenska som språk -->
+<head> <!-- Sidans inställningar -->
+    <meta charset="UTF-8"> <!-- Stöd för svenska bokstäver -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Anpassar sidan till skärmen -->
+    <title>Marabou Daim Cookie Clicker</title> <!-- Sidans titel -->
+    <link rel="stylesheet" href="style.css"> <!-- Kopplar CSS -->
+    <script src="script.js" defer></script> <!-- Kopplar JavaScript -->
+</head>
+<body> <!-- Sidans innehåll -->
+    <h1>Marabou Daim Cookie Clicker</h1> <!-- Spelets rubrik -->
+    <div id="game"> <!-- Spelets område -->
+        <p>Poäng: <span id="score">0</span></p> <!-- Visar poäng -->
+        <p>Poäng per klick: <span id="points-per-click">1</span></p> <!-- Visar poäng per klick -->
+        <p>Poäng per sekund: <span id="auto-points">0</span></p> <!-- Visar automatiska poäng -->
+        <button id="click-target">Klicka på mig, annars är du BLIND!</button> <!-- Huvudknappen -->
+        <div id="message-area"></div> <!-- Visar meddelanden -->
+        <div class="upgrade-card"> <!-- Första uppgraderingen -->
+            <h2>Grandmas ashes</h2> <!-- Namn -->
+            <p>+1 poäng per klick</p> <!-- Effekt -->
+            <p>Kostnad: <span id="upgrade-cost">10</span></p> <!-- Kostnad -->
+            <p>Köpta: <span id="upgrade-level">0</span></p> <!-- Antal köp -->
+            <button id="buy-upgrade" class="upgrade-button">Köp</button> <!-- Köpknapp -->
+        </div>
+        <div class="upgrade-card"> <!-- Andra uppgraderingen -->
+            <h2>Auto Marabou Cookie maker</h2> <!-- Namn -->
+            <p>+10 poäng per sekund</p> <!-- Effekt -->
+            <p>Kostnad: <span id="auto-cost">1000</span></p> <!-- Kostnad -->
+            <p>Köpta: <span id="auto-level">0</span></p> <!-- Antal köp -->
+            <button id="buy-auto-upgrade" class="upgrade-button">Köp</button> <!-- Köpknapp -->
+        </div>
+        <div class="upgrade-card"> <!-- Tredje uppgraderingen -->
+            <h2>Ultrons Daim Cookie</h2> <!-- Namn -->
+            <p>+100 poäng per klick</p> <!-- Effekt -->
+            <p>Kostnad: <span id="super-cost">100000</span></p> <!-- Kostnad -->
+            <p>Köpta: <span id="super-level">0</span></p> <!-- Antal köp -->
+            <button id="buy-super-upgrade" class="upgrade-button">Köp</button> <!-- Köpknapp -->
+        </div>
+    </div>
+</body>
+</html>
